@@ -1,0 +1,122 @@
+[
+  {
+    "id": "arithmetic-reasoning-1",
+    "question": "What is 25% of 200?",
+    "options": [
+      "25",
+      "40",
+      "50",
+      "75"
+    ],
+    "answerIndex": 2,
+    "explanation": "25% = 1/4, and 200 ÷ 4 = 50."
+  },
+  {
+    "id": "arithmetic-reasoning-2",
+    "question": "A car travels at 60 km/h. How far does it travel in 2.5 hours?",
+    "options": [
+      "120 km",
+      "140 km",
+      "150 km",
+      "180 km"
+    ],
+    "answerIndex": 2,
+    "explanation": "Distance = Speed × Time = 60 × 2.5 = 150 km."
+  },
+  {
+    "id": "arithmetic-reasoning-3",
+    "question": "If 5 pens cost Rs. 150, how much do 8 pens cost?",
+    "options": [
+      "Rs. 200",
+      "Rs. 220",
+      "Rs. 240",
+      "Rs. 260"
+    ],
+    "answerIndex": 2,
+    "explanation": "1 pen = Rs. 30; 8 pens = 8 × 30 = Rs. 240."
+  },
+  {
+    "id": "arithmetic-reasoning-4",
+    "question": "What is the average of 10, 20, 30, and 40?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answerIndex": 1,
+    "explanation": "(10 + 20 + 30 + 40) ÷ 4 = 100 ÷ 4 = 25."
+  },
+  {
+    "id": "arithmetic-reasoning-5",
+    "question": "A shirt priced at Rs. 1,000 has a 10% discount. What is the sale price?",
+    "options": [
+      "Rs. 850",
+      "Rs. 900",
+      "Rs. 910",
+      "Rs. 950"
+    ],
+    "answerIndex": 1,
+    "explanation": "10% of 1000 is 100; 1000 - 100 = Rs. 900."
+  },
+  {
+    "id": "arithmetic-reasoning-6",
+    "question": "If a rectangle has length 12 cm and width 5 cm, what is its area?",
+    "options": [
+      "17 cm²",
+      "34 cm²",
+      "60 cm²",
+      "30 cm²"
+    ],
+    "answerIndex": 2,
+    "explanation": "Area = length × width = 12 × 5 = 60 cm²."
+  },
+  {
+    "id": "arithmetic-reasoning-7",
+    "question": "A train covers 180 km in 3 hours. What is its speed?",
+    "options": [
+      "50 km/h",
+      "60 km/h",
+      "70 km/h",
+      "90 km/h"
+    ],
+    "answerIndex": 1,
+    "explanation": "Speed = 180 ÷ 3 = 60 km/h."
+  },
+  {
+    "id": "arithmetic-reasoning-8",
+    "question": "What is 3/4 expressed as a percentage?",
+    "options": [
+      "65%",
+      "70%",
+      "75%",
+      "80%"
+    ],
+    "answerIndex": 2,
+    "explanation": "3/4 × 100 = 75%."
+  },
+  {
+    "id": "arithmetic-reasoning-9",
+    "question": "If 2x + 6 = 18, what is x?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answerIndex": 2,
+    "explanation": "2x = 12 => x = 6."
+  },
+  {
+    "id": "arithmetic-reasoning-10",
+    "question": "A cadet runs 1.6 km in 8 minutes. At this pace, how many meters does he run per minute?",
+    "options": [
+      "150 m",
+      "180 m",
+      "200 m",
+      "250 m"
+    ],
+    "answerIndex": 2,
+    "explanation": "1.6 km = 1600 m; 1600 ÷ 8 = 200 m/min."
+  }
+]

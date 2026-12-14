@@ -1,0 +1,122 @@
+[
+  {
+    "id": "english-1",
+    "question": "Choose the correct preposition: He is fond ___ reading books.",
+    "options": [
+      "in",
+      "of",
+      "at",
+      "on"
+    ],
+    "answerIndex": 1,
+    "explanation": "'Fond of' is the correct prepositional phrase."
+  },
+  {
+    "id": "english-2",
+    "question": "Synonym of 'Brave' is:",
+    "options": [
+      "Coward",
+      "Courageous",
+      "Weak",
+      "Timid"
+    ],
+    "answerIndex": 1,
+    "explanation": "Courageous means brave."
+  },
+  {
+    "id": "english-3",
+    "question": "Antonym of 'Ancient' is:",
+    "options": [
+      "Old",
+      "Modern",
+      "Historic",
+      "Past"
+    ],
+    "answerIndex": 1,
+    "explanation": "Modern is the opposite of ancient."
+  },
+  {
+    "id": "english-4",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "She go to school daily.",
+      "She goes to school daily.",
+      "She going to school daily.",
+      "She gone to school daily."
+    ],
+    "answerIndex": 1,
+    "explanation": "Singular third-person subject 'She' takes 'goes'."
+  },
+  {
+    "id": "english-5",
+    "question": "Plural of 'Child' is:",
+    "options": [
+      "Childs",
+      "Children",
+      "Childrens",
+      "Childes"
+    ],
+    "answerIndex": 1,
+    "explanation": "Irregular plural of child is children."
+  },
+  {
+    "id": "english-6",
+    "question": "Fill in the blank: Ali is taller ___ his brother.",
+    "options": [
+      "then",
+      "than",
+      "from",
+      "to"
+    ],
+    "answerIndex": 1,
+    "explanation": "'Than' is used for comparisons."
+  },
+  {
+    "id": "english-7",
+    "question": "Passive voice of 'He writes a letter':",
+    "options": [
+      "A letter is written by him.",
+      "A letter was written by him.",
+      "A letter is writing by him.",
+      "A letter has written by him."
+    ],
+    "answerIndex": 0,
+    "explanation": "Present simple passive uses 'is/are + past participle'."
+  },
+  {
+    "id": "english-8",
+    "question": "Synonym of 'Rapid' is:",
+    "options": [
+      "Slow",
+      "Fast",
+      "Heavy",
+      "Late"
+    ],
+    "answerIndex": 1,
+    "explanation": "Rapid means fast or quick."
+  },
+  {
+    "id": "english-9",
+    "question": "Choose the correctly spelled word:",
+    "options": [
+      "Recieve",
+      "Receive",
+      "Receeve",
+      "Recive"
+    ],
+    "answerIndex": 1,
+    "explanation": "Correct spelling is 'Receive' (i before e except after c)."
+  },
+  {
+    "id": "english-10",
+    "question": "He has been living here ___ 2018.",
+    "options": [
+      "for",
+      "since",
+      "from",
+      "by"
+    ],
+    "answerIndex": 1,
+    "explanation": "'Since' is used with a specific starting point in time."
+  }
+]

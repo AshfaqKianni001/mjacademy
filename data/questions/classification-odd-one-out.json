@@ -1,0 +1,122 @@
+[
+  {
+    "id": "classification-odd-one-out-1",
+    "question": "Find the odd one out:",
+    "options": [
+      "Lahore",
+      "Karachi",
+      "Islamabad",
+      "London"
+    ],
+    "answerIndex": 3,
+    "explanation": "London is in the UK; the other three are cities in Pakistan."
+  },
+  {
+    "id": "classification-odd-one-out-2",
+    "question": "Find the odd one out:",
+    "options": [
+      "Triangle",
+      "Square",
+      "Circle",
+      "Rectangle"
+    ],
+    "answerIndex": 2,
+    "explanation": "Circle has no straight sides or corners; the others are polygons."
+  },
+  {
+    "id": "classification-odd-one-out-3",
+    "question": "Find the odd one out:",
+    "options": [
+      "Apple",
+      "Mango",
+      "Banana",
+      "Potato"
+    ],
+    "answerIndex": 3,
+    "explanation": "Potato is a vegetable; the others are fruits."
+  },
+  {
+    "id": "classification-odd-one-out-4",
+    "question": "Find the odd one out:",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "9"
+    ],
+    "answerIndex": 3,
+    "explanation": "9 is composite (3×3); 2, 3, and 5 are prime numbers."
+  },
+  {
+    "id": "classification-odd-one-out-5",
+    "question": "Find the odd one out:",
+    "options": [
+      "Iron",
+      "Copper",
+      "Silver",
+      "Wood"
+    ],
+    "answerIndex": 3,
+    "explanation": "Wood is a non-metal; the others are metals."
+  },
+  {
+    "id": "classification-odd-one-out-6",
+    "question": "Find the odd one out:",
+    "options": [
+      "January",
+      "March",
+      "May",
+      "April"
+    ],
+    "answerIndex": 3,
+    "explanation": "April has 30 days; January, March, and May have 31 days."
+  },
+  {
+    "id": "classification-odd-one-out-7",
+    "question": "Find the odd one out:",
+    "options": [
+      "Car",
+      "Bus",
+      "Truck",
+      "Boat"
+    ],
+    "answerIndex": 3,
+    "explanation": "Boat travels on water; the others travel on roads."
+  },
+  {
+    "id": "classification-odd-one-out-8",
+    "question": "Find the odd one out:",
+    "options": [
+      "Dollar",
+      "Rupee",
+      "Euro",
+      "Paris"
+    ],
+    "answerIndex": 3,
+    "explanation": "Paris is a city; the others are currencies."
+  },
+  {
+    "id": "classification-odd-one-out-9",
+    "question": "Find the odd one out:",
+    "options": [
+      "Guitar",
+      "Violin",
+      "Flute",
+      "Sitar"
+    ],
+    "answerIndex": 2,
+    "explanation": "Flute is a wind instrument; the others are string instruments."
+  },
+  {
+    "id": "classification-odd-one-out-10",
+    "question": "Find the odd one out:",
+    "options": [
+      "16",
+      "25",
+      "36",
+      "40"
+    ],
+    "answerIndex": 3,
+    "explanation": "40 is not a perfect square; 16, 25, and 36 are perfect squares."
+  }
+]

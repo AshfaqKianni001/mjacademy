@@ -1,0 +1,122 @@
+[
+  {
+    "id": "figure-series-1",
+    "question": "A triangle rotates 90° clockwise in each step: Up, Right, Down, ?",
+    "options": [
+      "Left",
+      "Up",
+      "Right",
+      "Diagonal"
+    ],
+    "answerIndex": 0,
+    "explanation": "Rotating 90° clockwise from Down points Left."
+  },
+  {
+    "id": "figure-series-2",
+    "question": "Number of sides in a figure series: Triangle (3), Square (4), Pentagon (5), ?",
+    "options": [
+      "Circle",
+      "Hexagon (6)",
+      "Octagon (8)",
+      "Triangle (3)"
+    ],
+    "answerIndex": 1,
+    "explanation": "Each figure adds 1 side: 3, 4, 5, 6 (Hexagon)."
+  },
+  {
+    "id": "figure-series-3",
+    "question": "A dot moves clockwise around the 4 corners of a square: Top-Left, Top-Right, Bottom-Right, ?",
+    "options": [
+      "Bottom-Left",
+      "Top-Left",
+      "Center",
+      "Top-Right"
+    ],
+    "answerIndex": 0,
+    "explanation": "Next clockwise corner is Bottom-Left."
+  },
+  {
+    "id": "figure-series-4",
+    "question": "Shading alternates: White, Black, White, Black, ?",
+    "options": [
+      "White",
+      "Black",
+      "Striped",
+      "Gray"
+    ],
+    "answerIndex": 0,
+    "explanation": "Alternating pattern returns to White."
+  },
+  {
+    "id": "figure-series-5",
+    "question": "An arrow points North, then North-East, then East, then South-East. Next?",
+    "options": [
+      "South",
+      "South-West",
+      "West",
+      "North"
+    ],
+    "answerIndex": 0,
+    "explanation": "45° clockwise rotation from South-East gives South."
+  },
+  {
+    "id": "figure-series-6",
+    "question": "Concentric circles increase: 1 circle, 2 circles, 3 circles, ?",
+    "options": [
+      "2 circles",
+      "4 circles",
+      "5 circles",
+      "1 circle"
+    ],
+    "answerIndex": 1,
+    "explanation": "Adds 1 concentric circle per frame: 4 circles."
+  },
+  {
+    "id": "figure-series-7",
+    "question": "A line segment doubles in count: 1 line, 2 lines, 4 lines, ?",
+    "options": [
+      "6 lines",
+      "8 lines",
+      "5 lines",
+      "10 lines"
+    ],
+    "answerIndex": 1,
+    "explanation": "Count doubles each step: 4 × 2 = 8 lines."
+  },
+  {
+    "id": "figure-series-8",
+    "question": "A crescent faces Right, Left, Right, Left, ?",
+    "options": [
+      "Up",
+      "Down",
+      "Right",
+      "Left"
+    ],
+    "answerIndex": 2,
+    "explanation": "Alternating Right/Left sequence gives Right."
+  },
+  {
+    "id": "figure-series-9",
+    "question": "A small square inside a circle moves: Top, Center, Bottom, Center, ?",
+    "options": [
+      "Top",
+      "Left",
+      "Right",
+      "Bottom"
+    ],
+    "answerIndex": 0,
+    "explanation": "Oscillating Top -> Center -> Bottom -> Center -> Top."
+  },
+  {
+    "id": "figure-series-10",
+    "question": "Diagonal lines in a box: 1, 3, 5, ?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answerIndex": 1,
+    "explanation": "Increases by +2 each step: 5 + 2 = 7."
+  }
+]

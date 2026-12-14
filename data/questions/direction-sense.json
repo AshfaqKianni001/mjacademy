@@ -1,0 +1,122 @@
+[
+  {
+    "id": "direction-sense-1",
+    "question": "A man walks 5 km North, then turns right and walks 3 km. Which direction is he facing now?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answerIndex": 2,
+    "explanation": "Facing North, turning right makes him face East."
+  },
+  {
+    "id": "direction-sense-2",
+    "question": "Sara walks 4 km East, then 3 km North. How far is she from the starting point?",
+    "options": [
+      "5 km",
+      "6 km",
+      "7 km",
+      "1 km"
+    ],
+    "answerIndex": 0,
+    "explanation": "By Pythagoras theorem: √(4² + 3²) = √25 = 5 km."
+  },
+  {
+    "id": "direction-sense-3",
+    "question": "If you face South and turn 90 degrees left, which direction do you face?",
+    "options": [
+      "North",
+      "East",
+      "West",
+      "South-West"
+    ],
+    "answerIndex": 1,
+    "explanation": "From South, a 90° left (counter-clockwise) turn faces East."
+  },
+  {
+    "id": "direction-sense-4",
+    "question": "Ahmed walks 10 m West, turns left and walks 10 m, then turns left again and walks 10 m. Which direction is he facing?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answerIndex": 2,
+    "explanation": "West -> left (South) -> left (East)."
+  },
+  {
+    "id": "direction-sense-5",
+    "question": "At sunrise, Bilal is facing the sun. Which direction is to his right?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sun rises in the East; facing East puts South on your right."
+  },
+  {
+    "id": "direction-sense-6",
+    "question": "A cadet runs 6 km North and then 6 km South. How far is he from his start?",
+    "options": [
+      "12 km",
+      "6 km",
+      "0 km",
+      "3 km"
+    ],
+    "answerIndex": 2,
+    "explanation": "Walking 6 km North and 6 km South returns him to the starting point."
+  },
+  {
+    "id": "direction-sense-7",
+    "question": "If North-East becomes North, what does East become?",
+    "options": [
+      "North-East",
+      "South-East",
+      "South",
+      "North-West"
+    ],
+    "answerIndex": 0,
+    "explanation": "Rotating 45° counter-clockwise turns East into North-East."
+  },
+  {
+    "id": "direction-sense-8",
+    "question": "Zain walks 8 m North, then 6 m East. What is the shortest distance back to start?",
+    "options": [
+      "14 m",
+      "10 m",
+      "12 m",
+      "8 m"
+    ],
+    "answerIndex": 1,
+    "explanation": "√(8² + 6²) = √(64 + 36) = 10 m."
+  },
+  {
+    "id": "direction-sense-9",
+    "question": "Facing West, you turn 180 degrees. Which direction are you facing now?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answerIndex": 2,
+    "explanation": "A 180° turn reverses West to East."
+  },
+  {
+    "id": "direction-sense-10",
+    "question": "A car travels 5 km South, turns right, and travels 5 km. In which direction is it from the starting point?",
+    "options": [
+      "South-West",
+      "South-East",
+      "North-West",
+      "North-East"
+    ],
+    "answerIndex": 0,
+    "explanation": "South then right (West) places it South-West of the start."
+  }
+]

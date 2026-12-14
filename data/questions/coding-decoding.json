@@ -1,0 +1,122 @@
+[
+  {
+    "id": "coding-decoding-1",
+    "question": "If CAT is coded as DBU, how is DOG coded?",
+    "options": [
+      "EPH",
+      "EOH",
+      "FPI",
+      "DPH"
+    ],
+    "answerIndex": 0,
+    "explanation": "Each letter shifts forward by +1: D->E, O->P, G->H."
+  },
+  {
+    "id": "coding-decoding-2",
+    "question": "If ARMY is coded as BSNZ, how is NAVY coded?",
+    "options": [
+      "OBWZ",
+      "OBWY",
+      "MCUX",
+      "PAWZ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Each letter shifts by +1: N->O, A->B, V->W, Y->Z."
+  },
+  {
+    "id": "coding-decoding-3",
+    "question": "If A=1, B=2, ..., what is the sum of CAB?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answerIndex": 1,
+    "explanation": "C(3) + A(1) + B(2) = 6."
+  },
+  {
+    "id": "coding-decoding-4",
+    "question": "If STAR is written as RATS, how is FLOW written?",
+    "options": [
+      "WOLF",
+      "FLWO",
+      "LOWF",
+      "OWLF"
+    ],
+    "answerIndex": 0,
+    "explanation": "The word is reversed letter by letter: FLOW -> WOLF."
+  },
+  {
+    "id": "coding-decoding-5",
+    "question": "If PEN is 35 (P=16, E=5, N=14), what is TEN?",
+    "options": [
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "answerIndex": 2,
+    "explanation": "T(20) + E(5) + N(14) = 39."
+  },
+  {
+    "id": "coding-decoding-6",
+    "question": "If Z=1, Y=2, X=3, what is W?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "23"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reverse alphabet numbering gives W = 4."
+  },
+  {
+    "id": "coding-decoding-7",
+    "question": "If BOOK is coded as CPPL, how is PAGE coded?",
+    "options": [
+      "QBHF",
+      "QBGF",
+      "RBHF",
+      "QAGF"
+    ],
+    "answerIndex": 0,
+    "explanation": "Each letter shifts +1: P->Q, A->B, G->H, E->F."
+  },
+  {
+    "id": "coding-decoding-8",
+    "question": "If SKY is coded as RJX, how is SUN coded?",
+    "options": [
+      "RTM",
+      "TVO",
+      "RTO",
+      "QSL"
+    ],
+    "answerIndex": 0,
+    "explanation": "Each letter shifts backward by -1: S->R, U->T, N->M."
+  },
+  {
+    "id": "coding-decoding-9",
+    "question": "If 123 means 'hot filtered coffee' and 356 means 'very hot day', which digit means 'hot'?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answerIndex": 2,
+    "explanation": "3 is the only common digit and 'hot' is the only common word."
+  },
+  {
+    "id": "coding-decoding-10",
+    "question": "If LION is coded as MHPO (+1, -1, +1, -1), what is BEAR?",
+    "options": [
+      "CDBQ",
+      "ADBQ",
+      "CFBS",
+      "CDAS"
+    ],
+    "answerIndex": 0,
+    "explanation": "Apply +1, -1, +1, -1: B+1=C, E-1=D, A+1=B, R-1=Q -> CDBQ."
+  }
+]

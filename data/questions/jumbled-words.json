@@ -1,0 +1,122 @@
+[
+  {
+    "id": "jumbled-words-1",
+    "question": "Unscramble 'RAKM' to form an English word:",
+    "options": [
+      "MARK",
+      "KRAM",
+      "MRAK",
+      "RAMK"
+    ],
+    "answerIndex": 0,
+    "explanation": "R-A-M-K rearranges to MARK."
+  },
+  {
+    "id": "jumbled-words-2",
+    "question": "Unscramble 'OLDC' to get a weather word:",
+    "options": [
+      "CLOD",
+      "COLD",
+      "DOLC",
+      "LOCD"
+    ],
+    "answerIndex": 1,
+    "explanation": "O-L-D-C rearranges to COLD."
+  },
+  {
+    "id": "jumbled-words-3",
+    "question": "Unscramble 'RATS' to form a celestial object:",
+    "options": [
+      "ARTS",
+      "RATS",
+      "STAR",
+      "TARS"
+    ],
+    "answerIndex": 2,
+    "explanation": "R-A-T-S rearranges to STAR."
+  },
+  {
+    "id": "jumbled-words-4",
+    "question": "Unscramble 'EERT' to form something that grows:",
+    "options": [
+      "TREE",
+      "TEER",
+      "REET",
+      "ERTE"
+    ],
+    "answerIndex": 0,
+    "explanation": "E-E-R-T rearranges to TREE."
+  },
+  {
+    "id": "jumbled-words-5",
+    "question": "Unscramble 'KOOB' to form a study item:",
+    "options": [
+      "KOBO",
+      "BOOK",
+      "BOKO",
+      "OKOB"
+    ],
+    "answerIndex": 1,
+    "explanation": "K-O-O-B rearranges to BOOK."
+  },
+  {
+    "id": "jumbled-words-6",
+    "question": "Unscramble 'PILTO' to form an aviation profession:",
+    "options": [
+      "PILOT",
+      "POLIT",
+      "TOILP",
+      "LOPT"
+    ],
+    "answerIndex": 0,
+    "explanation": "P-I-L-O-T rearranges to PILOT."
+  },
+  {
+    "id": "jumbled-words-7",
+    "question": "Unscramble 'VNAY' to form an armed force branch:",
+    "options": [
+      "VANY",
+      "NAVY",
+      "NYVA",
+      "YVAN"
+    ],
+    "answerIndex": 1,
+    "explanation": "V-N-A-Y rearranges to NAVY."
+  },
+  {
+    "id": "jumbled-words-8",
+    "question": "Unscramble 'HISP' to form a sea vessel:",
+    "options": [
+      "HIPS",
+      "SHIP",
+      "PISH",
+      "SPHI"
+    ],
+    "answerIndex": 1,
+    "explanation": "H-I-S-P rearranges to SHIP."
+  },
+  {
+    "id": "jumbled-words-9",
+    "question": "Unscramble 'ODLG' to form a precious metal:",
+    "options": [
+      "GLOD",
+      "GOLD",
+      "DOLG",
+      "LOGD"
+    ],
+    "answerIndex": 1,
+    "explanation": "O-D-L-G rearranges to GOLD."
+  },
+  {
+    "id": "jumbled-words-10",
+    "question": "Unscramble 'EARHT' to form our planet:",
+    "options": [
+      "HEART",
+      "EARTH",
+      "HATER",
+      "RHEAT"
+    ],
+    "answerIndex": 1,
+    "explanation": "E-A-R-H-T rearranges to EARTH (a planet)."
+  }
+]

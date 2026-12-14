@@ -1,0 +1,122 @@
+[
+  {
+    "id": "analogy-1",
+    "question": "Doctor : Hospital :: Teacher : ?",
+    "options": [
+      "School",
+      "Court",
+      "Bank",
+      "Factory"
+    ],
+    "answerIndex": 0,
+    "explanation": "A doctor works in a hospital; a teacher works in a school."
+  },
+  {
+    "id": "analogy-2",
+    "question": "Pen : Write :: Knife : ?",
+    "options": [
+      "Draw",
+      "Cut",
+      "Paint",
+      "Erase"
+    ],
+    "answerIndex": 1,
+    "explanation": "A pen is used to write; a knife is used to cut."
+  },
+  {
+    "id": "analogy-3",
+    "question": "Bird : Nest :: Bee : ?",
+    "options": [
+      "Den",
+      "Hive",
+      "Burrow",
+      "Stable"
+    ],
+    "answerIndex": 1,
+    "explanation": "A bird lives in a nest; a bee lives in a hive."
+  },
+  {
+    "id": "analogy-4",
+    "question": "Book : Pages :: Tree : ?",
+    "options": [
+      "Leaves",
+      "Bricks",
+      "Wheels",
+      "Strings"
+    ],
+    "answerIndex": 0,
+    "explanation": "A book has pages; a tree has leaves."
+  },
+  {
+    "id": "analogy-5",
+    "question": "Clock : Time :: Thermometer : ?",
+    "options": [
+      "Speed",
+      "Weight",
+      "Temperature",
+      "Distance"
+    ],
+    "answerIndex": 2,
+    "explanation": "A clock measures time; a thermometer measures temperature."
+  },
+  {
+    "id": "analogy-6",
+    "question": "Pilot : Aircraft :: Captain : ?",
+    "options": [
+      "Train",
+      "Ship",
+      "Bicycle",
+      "Bus"
+    ],
+    "answerIndex": 1,
+    "explanation": "A pilot commands an aircraft; a captain commands a ship."
+  },
+  {
+    "id": "analogy-7",
+    "question": "Eye : See :: Ear : ?",
+    "options": [
+      "Walk",
+      "Hear",
+      "Taste",
+      "Smell"
+    ],
+    "answerIndex": 1,
+    "explanation": "Eyes are for seeing; ears are for hearing."
+  },
+  {
+    "id": "analogy-8",
+    "question": "Winter : Cold :: Summer : ?",
+    "options": [
+      "Snow",
+      "Hot",
+      "Rain",
+      "Fog"
+    ],
+    "answerIndex": 1,
+    "explanation": "Winter is associated with cold weather; summer with hot weather."
+  },
+  {
+    "id": "analogy-9",
+    "question": "Author : Novel :: Poet : ?",
+    "options": [
+      "Poem",
+      "Sculpture",
+      "Song",
+      "Building"
+    ],
+    "answerIndex": 0,
+    "explanation": "An author writes a novel; a poet writes a poem."
+  },
+  {
+    "id": "analogy-10",
+    "question": "Shoe : Foot :: Glove : ?",
+    "options": [
+      "Head",
+      "Hand",
+      "Neck",
+      "Waist"
+    ],
+    "answerIndex": 1,
+    "explanation": "A shoe is worn on the foot; a glove is worn on the hand."
+  }
+]

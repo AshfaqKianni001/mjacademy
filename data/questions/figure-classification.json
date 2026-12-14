@@ -1,0 +1,122 @@
+[
+  {
+    "id": "figure-classification-1",
+    "question": "Which figure is the odd one out?",
+    "options": [
+      "Square",
+      "Rectangle",
+      "Rhombus",
+      "Circle"
+    ],
+    "answerIndex": 3,
+    "explanation": "Circle is curved; the other three are quadrilaterals."
+  },
+  {
+    "id": "figure-classification-2",
+    "question": "Which 3D shape is the odd one out?",
+    "options": [
+      "Cube",
+      "Cuboid",
+      "Sphere",
+      "Prism"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sphere has no flat faces or edges."
+  },
+  {
+    "id": "figure-classification-3",
+    "question": "Three figures have 4 equal sides; which does NOT?",
+    "options": [
+      "Square",
+      "Rhombus",
+      "Rectangle (non-square)",
+      "Rotated Square"
+    ],
+    "answerIndex": 2,
+    "explanation": "A general rectangle has two pairs of equal sides, not all four equal."
+  },
+  {
+    "id": "figure-classification-4",
+    "question": "Which symbol is asymmetric?",
+    "options": [
+      "H",
+      "O",
+      "X",
+      "F"
+    ],
+    "answerIndex": 3,
+    "explanation": "H, O, and X have symmetry; F has no line of symmetry."
+  },
+  {
+    "id": "figure-classification-5",
+    "question": "Three arrows point clockwise around a ring; one points counter-clockwise. Which is odd?",
+    "options": [
+      "Clockwise arrow 1",
+      "Clockwise arrow 2",
+      "Counter-clockwise arrow",
+      "Clockwise arrow 3"
+    ],
+    "answerIndex": 2,
+    "explanation": "The counter-clockwise arrow opposes the group direction."
+  },
+  {
+    "id": "figure-classification-6",
+    "question": "Which polygon has a different number of sides?",
+    "options": [
+      "Square",
+      "Trapezium",
+      "Parallelogram",
+      "Pentagon"
+    ],
+    "answerIndex": 3,
+    "explanation": "Pentagon has 5 sides; the others have 4 sides."
+  },
+  {
+    "id": "figure-classification-7",
+    "question": "Three figures are divided into equal halves; one is divided unequally. Which is odd?",
+    "options": [
+      "Equal halves (vertical)",
+      "Equal halves (horizontal)",
+      "Equal halves (diagonal)",
+      "Unequal 1:3 split"
+    ],
+    "answerIndex": 3,
+    "explanation": "Unequal split breaks the equal-division rule."
+  },
+  {
+    "id": "figure-classification-8",
+    "question": "Which letter has curved lines?",
+    "options": [
+      "A",
+      "E",
+      "C",
+      "T"
+    ],
+    "answerIndex": 2,
+    "explanation": "C is curved; A, E, and T use only straight segments."
+  },
+  {
+    "id": "figure-classification-9",
+    "question": "Three boxes contain 4 dots each; one contains 5 dots. Which is odd?",
+    "options": [
+      "Box with 4 dots",
+      "Box with 5 dots",
+      "2x2 dot box",
+      "Corner-4 dot box"
+    ],
+    "answerIndex": 1,
+    "explanation": "5 dots differs in count from 4 dots."
+  },
+  {
+    "id": "figure-classification-10",
+    "question": "Which angle is different from the rest?",
+    "options": [
+      "90°",
+      "90° rotated",
+      "Right angle",
+      "45° acute angle"
+    ],
+    "answerIndex": 3,
+    "explanation": "45° is acute, whereas the others are right angles (90°)."
+  }
+]

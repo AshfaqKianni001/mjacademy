@@ -1,0 +1,122 @@
+[
+  {
+    "id": "blood-relations-1",
+    "question": "Ali is the brother of Sara. Sara is the mother ofBilal. How is Ali related to Bilal?",
+    "options": [
+      "Father",
+      "Maternal Uncle",
+      "Cousin",
+      "Grandfather"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ali is Bilal's mother's brother, so he is Bilal's maternal uncle."
+  },
+  {
+    "id": "blood-relations-2",
+    "question": "Pointing to a photo, Salman said, 'He is the only son of my father.' Who is in the photo?",
+    "options": [
+      "Salman's brother",
+      "Salman himself",
+      "Salman's cousin",
+      "Salman's uncle"
+    ],
+    "answerIndex": 1,
+    "explanation": "The only son of Salman's father is Salman himself."
+  },
+  {
+    "id": "blood-relations-3",
+    "question": "A is the father of B, and C is the daughter of B. How is A related to C?",
+    "options": [
+      "Uncle",
+      "Brother",
+      "Grandfather",
+      "Father"
+    ],
+    "answerIndex": 2,
+    "explanation": "A is the father of C's parent (B), so A is C's grandfather."
+  },
+  {
+    "id": "blood-relations-4",
+    "question": "Fatima is Ayesha's sister. Ayesha is Zainab's mother. How is Fatima related to Zainab?",
+    "options": [
+      "Grandmother",
+      "Aunt (Khala)",
+      "Sister",
+      "Niece"
+    ],
+    "answerIndex": 1,
+    "explanation": "Fatima is Zainab's mother's sister, so she is Zainab's maternal aunt."
+  },
+  {
+    "id": "blood-relations-5",
+    "question": "Usman's father's only brother is Tariq. How is Tariq related to Usman?",
+    "options": [
+      "Paternal Uncle",
+      "Maternal Uncle",
+      "Cousin",
+      "Brother"
+    ],
+    "answerIndex": 0,
+    "explanation": "Father's brother is paternal uncle (Chacha/Taya)."
+  },
+  {
+    "id": "blood-relations-6",
+    "question": "If X is the husband of Y, and Z is the father of Y, how is Z related to X?",
+    "options": [
+      "Father",
+      "Father-in-law",
+      "Brother-in-law",
+      "Uncle"
+    ],
+    "answerIndex": 1,
+    "explanation": "Z is the father of X's wife Y, so Z is X's father-in-law."
+  },
+  {
+    "id": "blood-relations-7",
+    "question": "A woman introduces a man as the son of the brother of her mother. How is the man related to her?",
+    "options": [
+      "Nephew",
+      "Uncle",
+      "Cousin",
+      "Brother"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mother's brother's son is her cousin."
+  },
+  {
+    "id": "blood-relations-8",
+    "question": "Hamza and Omar are brothers. Hina is Omar's daughter. How is Hamza related to Hina?",
+    "options": [
+      "Father",
+      "Uncle",
+      "Grandfather",
+      "Brother"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hamza is the brother of Hina's father, so he is her uncle."
+  },
+  {
+    "id": "blood-relations-9",
+    "question": "P is Q's sister. R is P's mother. S is R's father. How is Q related to S?",
+    "options": [
+      "Grandchild",
+      "Son",
+      "Uncle",
+      "Brother"
+    ],
+    "answerIndex": 0,
+    "explanation": "S is the father of Q's mother R, so Q is S's grandchild."
+  },
+  {
+    "id": "blood-relations-10",
+    "question": "A boy says, 'My mother is the only daughter of your father.' How is the boy related to the listener (male)?",
+    "options": [
+      "Son",
+      "Nephew",
+      "Brother",
+      "Cousin"
+    ],
+    "answerIndex": 1,
+    "explanation": "The listener's father's only daughter is the listener's sister, so the boy is his nephew."
+  }
+]

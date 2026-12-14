@@ -1,0 +1,122 @@
+[
+  {
+    "id": "alpha-numeric-series-1",
+    "question": "Complete: A1, B2, C3, D4, ?",
+    "options": [
+      "E5",
+      "E6",
+      "F5",
+      "D5"
+    ],
+    "answerIndex": 0,
+    "explanation": "Letter advances +1 (E) and number advances +1 (5)."
+  },
+  {
+    "id": "alpha-numeric-series-2",
+    "question": "Complete: C3, F6, I9, L12, ?",
+    "options": [
+      "N14",
+      "O15",
+      "P16",
+      "M13"
+    ],
+    "answerIndex": 1,
+    "explanation": "Letter +3 and number +3: O is the 15th letter."
+  },
+  {
+    "id": "alpha-numeric-series-3",
+    "question": "Complete: Z26, X24, V22, T20, ?",
+    "options": [
+      "S19",
+      "R18",
+      "Q17",
+      "P16"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reverse alphabet stepping by -2 with matching position: R18."
+  },
+  {
+    "id": "alpha-numeric-series-4",
+    "question": "Complete: 2B, 4D, 8H, 16P, ?",
+    "options": [
+      "32F",
+      "32Z",
+      "24T",
+      "32D"
+    ],
+    "answerIndex": 0,
+    "explanation": "Numbers double (32); letter positions 2, 4, 8, 16, 32 mod 26 = 6 (F)."
+  },
+  {
+    "id": "alpha-numeric-series-5",
+    "question": "Complete: A2, C6, E10, G14, ?",
+    "options": [
+      "H16",
+      "I18",
+      "J20",
+      "I16"
+    ],
+    "answerIndex": 1,
+    "explanation": "Letters skip one (+2 -> I), numbers add 4 (14 + 4 = 18)."
+  },
+  {
+    "id": "alpha-numeric-series-6",
+    "question": "Complete: P16, N14, L12, J10, ?",
+    "options": [
+      "H8",
+      "I9",
+      "G7",
+      "K11"
+    ],
+    "answerIndex": 0,
+    "explanation": "Subtract 2 from both letter position and number: H8."
+  },
+  {
+    "id": "alpha-numeric-series-7",
+    "question": "Complete: 1A, 4D, 9I, 16P, ?",
+    "options": [
+      "25Y",
+      "25X",
+      "20T",
+      "25W"
+    ],
+    "answerIndex": 0,
+    "explanation": "Squares of 1..5 paired with their alphabet position: 25 is Y."
+  },
+  {
+    "id": "alpha-numeric-series-8",
+    "question": "Complete: B5, D10, F15, H20, ?",
+    "options": [
+      "J25",
+      "I25",
+      "K30",
+      "J24"
+    ],
+    "answerIndex": 0,
+    "explanation": "Letter +2 (J) and number +5 (25)."
+  },
+  {
+    "id": "alpha-numeric-series-9",
+    "question": "Complete: M13, O15, Q17, S19, ?",
+    "options": [
+      "T20",
+      "U21",
+      "V22",
+      "W23"
+    ],
+    "answerIndex": 1,
+    "explanation": "Letter +2 and matching position: U21."
+  },
+  {
+    "id": "alpha-numeric-series-10",
+    "question": "Complete: K11, L12, N14, Q17, ?",
+    "options": [
+      "U21",
+      "T20",
+      "V22",
+      "S19"
+    ],
+    "answerIndex": 0,
+    "explanation": "Increments are +1, +2, +3, next +4: 17 + 4 = 21 (U21)."
+  }
+]

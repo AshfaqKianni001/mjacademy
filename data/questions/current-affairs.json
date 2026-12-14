@@ -1,0 +1,122 @@
+[
+  {
+    "id": "current-affairs-1",
+    "question": "Which organization is Pakistan a founding member of, focused on regional cooperation in South Asia?",
+    "options": [
+      "NATO",
+      "SAARC",
+      "EU",
+      "ASEAN"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pakistan is a founding member of SAARC."
+  },
+  {
+    "id": "current-affairs-2",
+    "question": "CPEC connects Gwadar Port in Pakistan to which region of China?",
+    "options": [
+      "Shanghai",
+      "Xinjiang (Kashgar)",
+      "Beijing",
+      "Guangzhou"
+    ],
+    "answerIndex": 1,
+    "explanation": "CPEC links Gwadar to Kashgar in Xinjiang."
+  },
+  {
+    "id": "current-affairs-3",
+    "question": "Which seaport in Balochistan is a deep-water port developed for regional trade?",
+    "options": [
+      "Port Qasim",
+      "Gwadar Port",
+      "Ormara Port",
+      "Pasni Port"
+    ],
+    "answerIndex": 1,
+    "explanation": "Gwadar Port is Pakistan's strategic deep-water port."
+  },
+  {
+    "id": "current-affairs-4",
+    "question": "The headquarters of the Organisation of Islamic Cooperation (OIC) is in:",
+    "options": [
+      "Riyadh",
+      "Jeddah",
+      "Cairo",
+      "Ankara"
+    ],
+    "answerIndex": 1,
+    "explanation": "OIC headquarters is in Jeddah, Saudi Arabia."
+  },
+  {
+    "id": "current-affairs-5",
+    "question": "Which fighter aircraft was jointly developed by Pakistan and China?",
+    "options": [
+      "F-16",
+      "JF-17 Thunder",
+      "Mirage III",
+      "Su-30"
+    ],
+    "answerIndex": 1,
+    "explanation": "JF-17 Thunder is jointly developed by PAC Kamra and CAC China."
+  },
+  {
+    "id": "current-affairs-6",
+    "question": "Which Pakistani institution oversees nuclear energy and peaceful nuclear applications?",
+    "options": [
+      "SUPARCO",
+      "PAEC",
+      "NESCOM",
+      "NUST"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pakistan Atomic Energy Commission (PAEC)."
+  },
+  {
+    "id": "current-affairs-7",
+    "question": "What is Pakistan's national space agency called?",
+    "options": [
+      "NASA",
+      "SUPARCO",
+      "ISRO",
+      "ESA"
+    ],
+    "answerIndex": 1,
+    "explanation": "Space and Upper Atmosphere Research Commission (SUPARCO)."
+  },
+  {
+    "id": "current-affairs-8",
+    "question": "Which international organization oversees global aviation standards?",
+    "options": [
+      "IMO",
+      "ICAO",
+      "WHO",
+      "UNESCO"
+    ],
+    "answerIndex": 1,
+    "explanation": "International Civil Aviation Organization (ICAO)."
+  },
+  {
+    "id": "current-affairs-9",
+    "question": "Which pass connects Pakistan with China via the Karakoram Highway?",
+    "options": [
+      "Khyber Pass",
+      "Khunjerab Pass",
+      "Bolan Pass",
+      "Lowari Pass"
+    ],
+    "answerIndex": 1,
+    "explanation": "Khunjerab Pass is the highest paved border crossing."
+  },
+  {
+    "id": "current-affairs-10",
+    "question": "Which city hosts the Pakistan Military Academy (PMA)?",
+    "options": [
+      "Rawalpindi",
+      "Kakul (Abbottabad)",
+      "Risalpur",
+      "Karachi"
+    ],
+    "answerIndex": 1,
+    "explanation": "PMA is located at Kakul, Abbottabad."
+  }
+]

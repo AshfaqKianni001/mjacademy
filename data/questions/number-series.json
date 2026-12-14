@@ -1,0 +1,122 @@
+[
+  {
+    "id": "number-series-1",
+    "question": "Complete the series: 3, 7, 11, 15, ?",
+    "options": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "answerIndex": 1,
+    "explanation": "Each term increases by 4: 15 + 4 = 19."
+  },
+  {
+    "id": "number-series-2",
+    "question": "Complete the series: 2, 6, 18, 54, ?",
+    "options": [
+      "108",
+      "144",
+      "162",
+      "216"
+    ],
+    "answerIndex": 2,
+    "explanation": "Each term is multiplied by 3: 54 × 3 = 162."
+  },
+  {
+    "id": "number-series-3",
+    "question": "Complete the series: 1, 4, 9, 16, 25, ?",
+    "options": [
+      "30",
+      "35",
+      "36",
+      "49"
+    ],
+    "answerIndex": 2,
+    "explanation": "These are squares of natural numbers: 6² = 36."
+  },
+  {
+    "id": "number-series-4",
+    "question": "Complete the series: 100, 92, 84, 76, ?",
+    "options": [
+      "66",
+      "68",
+      "70",
+      "72"
+    ],
+    "answerIndex": 1,
+    "explanation": "Each term decreases by 8: 76 - 8 = 68."
+  },
+  {
+    "id": "number-series-5",
+    "question": "Complete the series: 5, 10, 20, 40, ?",
+    "options": [
+      "60",
+      "70",
+      "80",
+      "90"
+    ],
+    "answerIndex": 2,
+    "explanation": "Each term doubles: 40 × 2 = 80."
+  },
+  {
+    "id": "number-series-6",
+    "question": "Complete the series: 1, 1, 2, 3, 5, 8, ?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "15"
+    ],
+    "answerIndex": 2,
+    "explanation": "Fibonacci pattern: sum of previous two terms (5 + 8 = 13)."
+  },
+  {
+    "id": "number-series-7",
+    "question": "Complete the series: 4, 7, 12, 19, 28, ?",
+    "options": [
+      "37",
+      "39",
+      "41",
+      "43"
+    ],
+    "answerIndex": 1,
+    "explanation": "Differences are +3, +5, +7, +9, so next is +11: 28 + 11 = 39."
+  },
+  {
+    "id": "number-series-8",
+    "question": "Complete the series: 81, 27, 9, 3, ?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "1.5"
+    ],
+    "answerIndex": 1,
+    "explanation": "Each term is divided by 3: 3 ÷ 3 = 1."
+  },
+  {
+    "id": "number-series-9",
+    "question": "Complete the series: 10, 13, 18, 25, 34, ?",
+    "options": [
+      "43",
+      "45",
+      "47",
+      "49"
+    ],
+    "answerIndex": 1,
+    "explanation": "Differences are +3, +5, +7, +9, next +11: 34 + 11 = 45."
+  },
+  {
+    "id": "number-series-10",
+    "question": "Complete the series: 2, 5, 11, 23, 47, ?",
+    "options": [
+      "91",
+      "93",
+      "95",
+      "97"
+    ],
+    "answerIndex": 2,
+    "explanation": "Rule: (previous × 2) + 1. 47 × 2 + 1 = 95."
+  }
+]

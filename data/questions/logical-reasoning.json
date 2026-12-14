@@ -1,0 +1,122 @@
+[
+  {
+    "id": "logical-reasoning-1",
+    "question": "All cadets are disciplined. Ali is a cadet. Therefore:",
+    "options": [
+      "Ali is disciplined",
+      "Ali is lazy",
+      "No cadet is disciplined",
+      "Cannot say"
+    ],
+    "answerIndex": 0,
+    "explanation": "By direct syllogism, Ali must be disciplined."
+  },
+  {
+    "id": "logical-reasoning-2",
+    "question": "Some birds can fly. Eagle is a bird. Which is definitely true?",
+    "options": [
+      "All birds are eagles",
+      "Eagles are birds",
+      "No bird can fly",
+      "Eagles cannot fly"
+    ],
+    "answerIndex": 1,
+    "explanation": "The premise states Eagle is a bird."
+  },
+  {
+    "id": "logical-reasoning-3",
+    "question": "If it rains, the ground gets wet. The ground is dry. Therefore:",
+    "options": [
+      "It rained heavily",
+      "It did not rain",
+      "It is snowing",
+      "Cannot say"
+    ],
+    "answerIndex": 1,
+    "explanation": "Contrapositive: if ground is not wet, it did not rain."
+  },
+  {
+    "id": "logical-reasoning-4",
+    "question": "No fish is a mammal. Whale is a mammal. Therefore:",
+    "options": [
+      "Whale is a fish",
+      "Whale is not a fish",
+      "Some fish are whales",
+      "All mammals are fish"
+    ],
+    "answerIndex": 1,
+    "explanation": "Since no fish is a mammal, a mammal cannot be a fish."
+  },
+  {
+    "id": "logical-reasoning-5",
+    "question": "Statement: Every officer must pass ISSB. Conclusion: If Omar is an officer, he passed ISSB.",
+    "options": [
+      "True",
+      "False",
+      "Uncertain",
+      "Irrelevant"
+    ],
+    "answerIndex": 0,
+    "explanation": "The conclusion follows logically from the universal rule."
+  },
+  {
+    "id": "logical-reasoning-6",
+    "question": "All squares are rectangles. All rectangles have 4 sides. Therefore:",
+    "options": [
+      "All squares have 4 sides",
+      "No square has 4 sides",
+      "Circles have 4 sides",
+      "Rectangles are squares"
+    ],
+    "answerIndex": 0,
+    "explanation": "Transitive property: Squares -> Rectangles -> 4 sides."
+  },
+  {
+    "id": "logical-reasoning-7",
+    "question": "If A > B and B > C, which is false?",
+    "options": [
+      "A > C",
+      "C < A",
+      "C > A",
+      "B < A"
+    ],
+    "answerIndex": 2,
+    "explanation": "Since A > B > C, C cannot be greater than A."
+  },
+  {
+    "id": "logical-reasoning-8",
+    "question": "Either Sara is in the library or in the lab. She is not in the library. Therefore:",
+    "options": [
+      "She is in the lab",
+      "She is at home",
+      "She is in both",
+      "Cannot say"
+    ],
+    "answerIndex": 0,
+    "explanation": "Disjunctive syllogism: eliminating one option confirms the other."
+  },
+  {
+    "id": "logical-reasoning-9",
+    "question": "All roses are flowers. Some flowers fade quickly. Can we conclude all roses fade quickly?",
+    "options": [
+      "Yes",
+      "No",
+      "Always",
+      "Definitely"
+    ],
+    "answerIndex": 1,
+    "explanation": "Some flowers fading does not mean all roses fade quickly."
+  },
+  {
+    "id": "logical-reasoning-10",
+    "question": "If all A are B, and no B are C, then:",
+    "options": [
+      "No A are C",
+      "All A are C",
+      "Some A are C",
+      "All C are A"
+    ],
+    "answerIndex": 0,
+    "explanation": "A is inside B, and B is disjoint from C, so no A can be C."
+  }
+]

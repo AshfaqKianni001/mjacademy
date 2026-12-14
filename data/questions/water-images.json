@@ -1,0 +1,122 @@
+[
+  {
+    "id": "water-images-1",
+    "question": "In a water image (horizontal reflection), Top swaps with:",
+    "options": [
+      "Left",
+      "Right",
+      "Bottom",
+      "Center"
+    ],
+    "answerIndex": 2,
+    "explanation": "Water reflection flips top and bottom while keeping left and right."
+  },
+  {
+    "id": "water-images-2",
+    "question": "Which capital letter looks identical in a water image?",
+    "options": [
+      "A",
+      "E",
+      "V",
+      "T"
+    ],
+    "answerIndex": 1,
+    "explanation": "E has horizontal symmetry (top and bottom halves match)."
+  },
+  {
+    "id": "water-images-3",
+    "question": "An arrow pointing Up (↑) appears in water as pointing:",
+    "options": [
+      "Up (↑)",
+      "Down (↓)",
+      "Left (←)",
+      "Right (→)"
+    ],
+    "answerIndex": 1,
+    "explanation": "Up flips to Down in a water image."
+  },
+  {
+    "id": "water-images-4",
+    "question": "Which set of letters ALL remain unchanged in a water image?",
+    "options": [
+      "B, C, D, E",
+      "A, M, T, U",
+      "F, G, L, P",
+      "V, W, Y, Z"
+    ],
+    "answerIndex": 0,
+    "explanation": "B, C, D, and E are horizontally symmetric."
+  },
+  {
+    "id": "water-images-5",
+    "question": "A triangle pointing Up (△) appears in water as:",
+    "options": [
+      "Pointing Up (△)",
+      "Pointing Down (▽)",
+      "Pointing Right",
+      "A Square"
+    ],
+    "answerIndex": 1,
+    "explanation": "Top vertex flips to the bottom."
+  },
+  {
+    "id": "water-images-6",
+    "question": "In a water image, a dot at Top-Right of a box moves to:",
+    "options": [
+      "Top-Left",
+      "Bottom-Left",
+      "Bottom-Right",
+      "Center"
+    ],
+    "answerIndex": 2,
+    "explanation": "Top swaps with Bottom; Right stays Right."
+  },
+  {
+    "id": "water-images-7",
+    "question": "What is the water image of 'H'?",
+    "options": [
+      "H",
+      "I",
+      "X",
+      "T"
+    ],
+    "answerIndex": 0,
+    "explanation": "H is both vertically and horizontally symmetric."
+  },
+  {
+    "id": "water-images-8",
+    "question": "A semicircle flat on the bottom (⌒) appears in water as:",
+    "options": [
+      "⌒",
+      "⌣",
+      "(",
+      ")"
+    ],
+    "answerIndex": 1,
+    "explanation": "The arch flips upside down (⌣)."
+  },
+  {
+    "id": "water-images-9",
+    "question": "If an arrow points North-East (↗), its water image points:",
+    "options": [
+      "North-West (↖)",
+      "South-East (↘)",
+      "South-West (↙)",
+      "North (↑)"
+    ],
+    "answerIndex": 1,
+    "explanation": "North flips to South while East stays East -> South-East."
+  },
+  {
+    "id": "water-images-10",
+    "question": "Which digit looks the same in a water image?",
+    "options": [
+      "6",
+      "9",
+      "8",
+      "7"
+    ],
+    "answerIndex": 2,
+    "explanation": "8 is horizontally symmetric."
+  }
+]

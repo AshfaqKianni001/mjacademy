@@ -1,0 +1,122 @@
+[
+  {
+    "id": "day-date-calendar-1",
+    "question": "If today is Monday, what day will it be after 7 days?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "answerIndex": 1,
+    "explanation": "Every 7 days repeats the same weekday."
+  },
+  {
+    "id": "day-date-calendar-2",
+    "question": "If today is Friday, what day will it be after 10 days?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "answerIndex": 1,
+    "explanation": "10 mod 7 = 3 days after Friday: Saturday, Sunday, Monday."
+  },
+  {
+    "id": "day-date-calendar-3",
+    "question": "Which of the following is a leap year?",
+    "options": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "answerIndex": 2,
+    "explanation": "2024 is divisible by 4, so it is a leap year."
+  },
+  {
+    "id": "day-date-calendar-4",
+    "question": "How many days are there in February in a leap year?",
+    "options": [
+      "28",
+      "29",
+      "30",
+      "31"
+    ],
+    "answerIndex": 1,
+    "explanation": "A leap year has 29 days in February."
+  },
+  {
+    "id": "day-date-calendar-5",
+    "question": "If the 1st of a month is Sunday, what day is the 15th of the same month?",
+    "options": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Tuesday"
+    ],
+    "answerIndex": 1,
+    "explanation": "1 + 14 = 15; adding 14 days (2 weeks) keeps the day Sunday."
+  },
+  {
+    "id": "day-date-calendar-6",
+    "question": "If yesterday was Wednesday, what will tomorrow be?",
+    "options": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Tuesday"
+    ],
+    "answerIndex": 1,
+    "explanation": "Yesterday = Wednesday => Today = Thursday => Tomorrow = Friday."
+  },
+  {
+    "id": "day-date-calendar-7",
+    "question": "How many weeks are there in 35 days?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answerIndex": 1,
+    "explanation": "35 ÷ 7 = 5 weeks."
+  },
+  {
+    "id": "day-date-calendar-8",
+    "question": "If 10th March is Tuesday, what day is 17th March?",
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "answerIndex": 1,
+    "explanation": "7 days later is the same day: Tuesday."
+  },
+  {
+    "id": "day-date-calendar-9",
+    "question": "Which month always has fewer than 30 days?",
+    "options": [
+      "January",
+      "February",
+      "April",
+      "June"
+    ],
+    "answerIndex": 1,
+    "explanation": "February has 28 or 29 days."
+  },
+  {
+    "id": "day-date-calendar-10",
+    "question": "If day before yesterday was Saturday, what day is today?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Friday"
+    ],
+    "answerIndex": 1,
+    "explanation": "Day before yesterday = Saturday => Yesterday = Sunday => Today = Monday."
+  }
+]

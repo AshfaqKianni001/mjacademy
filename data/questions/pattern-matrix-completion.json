@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pattern-matrix-completion-1",
+    "question": "In a 3×3 matrix, Row 1 has 1, 2, 3 circles; Row 2 has 2, 3, 4 circles; Row 3 has 3, 4, ? circles.",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answerIndex": 1,
+    "explanation": "Each row increases by +1 across columns: 3, 4, 5."
+  },
+  {
+    "id": "pattern-matrix-completion-2",
+    "question": "Each row in a 3×3 grid contains Triangle, Square, and Circle once. Row 3 has Circle and Triangle. Missing shape?",
+    "options": [
+      "Circle",
+      "Triangle",
+      "Square",
+      "Star"
+    ],
+    "answerIndex": 2,
+    "explanation": "Square is missing to complete the set of three."
+  },
+  {
+    "id": "pattern-matrix-completion-3",
+    "question": "Column 1 + Column 2 overlays to form Column 3. If Col 1 is '|' and Col 2 is '—', Col 3 is:",
+    "options": [
+      "+",
+      "O",
+      "X",
+      "/"
+    ],
+    "answerIndex": 0,
+    "explanation": "Vertical line overlaid with horizontal line forms '+'."
+  },
+  {
+    "id": "pattern-matrix-completion-4",
+    "question": "A 2×2 matrix has Top-Left: Arrow Up, Top-Right: Arrow Right, Bottom-Left: Arrow Left. To complete 4 directions, Bottom-Right is:",
+    "options": [
+      "Arrow Up",
+      "Arrow Down",
+      "Arrow Left",
+      "Arrow Right"
+    ],
+    "answerIndex": 1,
+    "explanation": "Arrow Down completes the four cardinal directions."
+  },
+  {
+    "id": "pattern-matrix-completion-5",
+    "question": "Row 1: White, Gray, Black. Row 2: Gray, Black, White. Row 3: Black, White, ?",
+    "options": [
+      "White",
+      "Gray",
+      "Black",
+      "Striped"
+    ],
+    "answerIndex": 1,
+    "explanation": "Latin square pattern: Gray is missing in Row 3."
+  },
+  {
+    "id": "pattern-matrix-completion-6",
+    "question": "Each step down a column rotates a shape by 90°. Top: Up, Middle: Right, Bottom: ?",
+    "options": [
+      "Down",
+      "Left",
+      "Up",
+      "Right"
+    ],
+    "answerIndex": 0,
+    "explanation": "90° clockwise from Right is Down."
+  },
+  {
+    "id": "pattern-matrix-completion-7",
+    "question": "Row 1 has 2 stars, 4 stars, 6 stars. Row 2 has 1 star, 3 stars, 5 stars. Row 3 has 3, 5, ? stars.",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answerIndex": 1,
+    "explanation": "Each column adds +2 across the row: 5 + 2 = 7."
+  },
+  {
+    "id": "pattern-matrix-completion-8",
+    "question": "In a 3×3 grid, outer frame shapes are Square, Circle, Triangle per row, and inner dots are 1, 2, 3 per column. Row 2 (Circle) Col 3 has:",
+    "options": [
+      "Circle with 3 dots",
+      "Square with 2 dots",
+      "Triangle with 3 dots",
+      "Circle with 1 dot"
+    ],
+    "answerIndex": 0,
+    "explanation": "Row 2 gives Circle, Column 3 gives 3 dots."
+  },
+  {
+    "id": "pattern-matrix-completion-9",
+    "question": "Col 3 removes Col 2's elements from Col 1. Col 1 has 5 lines, Col 2 has 2 lines. Col 3 has:",
+    "options": [
+      "7 lines",
+      "3 lines",
+      "2 lines",
+      "5 lines"
+    ],
+    "answerIndex": 1,
+    "explanation": "5 - 2 = 3 lines."
+  },
+  {
+    "id": "pattern-matrix-completion-10",
+    "question": "Diagonal elements of a 3×3 matrix are all Stars. Top-Left is Star, Center is Star, Bottom-Right is:",
+    "options": [
+      "Circle",
+      "Square",
+      "Star",
+      "Triangle"
+    ],
+    "answerIndex": 2,
+    "explanation": "Main diagonal rule requires Star at Bottom-Right."
+  }
+]

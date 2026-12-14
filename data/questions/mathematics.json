@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mathematics-1",
+    "question": "What is the value of sin(90°)?",
+    "options": [
+      "0",
+      "0.5",
+      "1",
+      "-1"
+    ],
+    "answerIndex": 2,
+    "explanation": "sin(90°) = 1."
+  },
+  {
+    "id": "mathematics-2",
+    "question": "Solve for x: 3x - 9 = 0",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "9"
+    ],
+    "answerIndex": 2,
+    "explanation": "3x = 9 => x = 3."
+  },
+  {
+    "id": "mathematics-3",
+    "question": "What is the sum of interior angles of a triangle?",
+    "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "answerIndex": 1,
+    "explanation": "Angles in any triangle sum to 180°."
+  },
+  {
+    "id": "mathematics-4",
+    "question": "What is √144?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answerIndex": 1,
+    "explanation": "12 × 12 = 144."
+  },
+  {
+    "id": "mathematics-5",
+    "question": "If a² - b² = (a - b)(?), what is ?",
+    "options": [
+      "a - b",
+      "a + b",
+      "a × b",
+      "2a"
+    ],
+    "answerIndex": 1,
+    "explanation": "Difference of squares: a² - b² = (a - b)(a + b)."
+  },
+  {
+    "id": "mathematics-6",
+    "question": "What is the derivative of x² with respect to x?",
+    "options": [
+      "x",
+      "2x",
+      "x²",
+      "2"
+    ],
+    "answerIndex": 1,
+    "explanation": "d/dx(x²) = 2x."
+  },
+  {
+    "id": "mathematics-7",
+    "question": "What is log₁₀(100)?",
+    "options": [
+      "1",
+      "2",
+      "10",
+      "100"
+    ],
+    "answerIndex": 1,
+    "explanation": "10² = 100, so log₁₀(100) = 2."
+  },
+  {
+    "id": "mathematics-8",
+    "question": "In a right triangle with legs 3 and 4, the hypotenuse is:",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "12"
+    ],
+    "answerIndex": 0,
+    "explanation": "√(3² + 4²) = 5."
+  },
+  {
+    "id": "mathematics-9",
+    "question": "What is the value of 2⁰?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Undefined"
+    ],
+    "answerIndex": 1,
+    "explanation": "Any non-zero number raised to the power 0 equals 1."
+  },
+  {
+    "id": "mathematics-10",
+    "question": "If the radius of a circle is 7 cm, what is its diameter?",
+    "options": [
+      "7 cm",
+      "14 cm",
+      "21 cm",
+      "49 cm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Diameter = 2 × radius = 14 cm."
+  }
+]

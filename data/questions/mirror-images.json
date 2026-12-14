@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mirror-images-1",
+    "question": "What is the mirror image (vertical mirror on right) of the letter 'B'?",
+    "options": [
+      "B unchanged",
+      "B facing left",
+      "P",
+      "D"
+    ],
+    "answerIndex": 1,
+    "explanation": "Vertical mirror flips left and right, so B's curves face left."
+  },
+  {
+    "id": "mirror-images-2",
+    "question": "Which capital letter looks identical in a vertical mirror?",
+    "options": [
+      "F",
+      "G",
+      "A",
+      "J"
+    ],
+    "answerIndex": 2,
+    "explanation": "A is vertically symmetric, so its mirror image looks identical."
+  },
+  {
+    "id": "mirror-images-3",
+    "question": "If a clock shows 3:00, what time does its mirror image show?",
+    "options": [
+      "3:00",
+      "9:00",
+      "6:00",
+      "12:00"
+    ],
+    "answerIndex": 1,
+    "explanation": "12:00 - 3:00 = 9:00."
+  },
+  {
+    "id": "mirror-images-4",
+    "question": "What is the mirror image of the word 'MOM'?",
+    "options": [
+      "WOW",
+      "MOM",
+      "NON",
+      "OMO"
+    ],
+    "answerIndex": 1,
+    "explanation": "M, O, and M are all vertically symmetric and palindromic."
+  },
+  {
+    "id": "mirror-images-5",
+    "question": "An arrow points Right (→). In a vertical mirror, it points:",
+    "options": [
+      "Up",
+      "Down",
+      "Left (←)",
+      "Right (→)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Horizontal direction reverses in a vertical mirror."
+  },
+  {
+    "id": "mirror-images-6",
+    "question": "If a clock shows 4:00, what time appears in its mirror image?",
+    "options": [
+      "8:00",
+      "7:00",
+      "10:00",
+      "2:00"
+    ],
+    "answerIndex": 0,
+    "explanation": "12:00 - 4:00 = 8:00."
+  },
+  {
+    "id": "mirror-images-7",
+    "question": "Which set of letters ALL remain unchanged in a vertical mirror?",
+    "options": [
+      "A, H, I, M",
+      "B, C, D, E",
+      "F, G, J, L",
+      "P, Q, R, S"
+    ],
+    "answerIndex": 0,
+    "explanation": "A, H, I, and M each have vertical line symmetry."
+  },
+  {
+    "id": "mirror-images-8",
+    "question": "In a vertical mirror, the number '12' appears reversed left-to-right as:",
+    "options": [
+      "21 (with flipped digits)",
+      "12 unchanged",
+      "51",
+      "22"
+    ],
+    "answerIndex": 0,
+    "explanation": "Order reverses (2 then 1) and each digit flips horizontally."
+  },
+  {
+    "id": "mirror-images-9",
+    "question": "A triangle has its right-angle corner at Bottom-Left. In a vertical mirror, the right-angle corner moves to:",
+    "options": [
+      "Top-Left",
+      "Bottom-Right",
+      "Top-Right",
+      "Bottom-Left"
+    ],
+    "answerIndex": 1,
+    "explanation": "Left swaps with Right; Bottom remains Bottom."
+  },
+  {
+    "id": "mirror-images-10",
+    "question": "If a clock shows 10:30, what time does its mirror image show?",
+    "options": [
+      "1:30",
+      "2:30",
+      "11:30",
+      "4:30"
+    ],
+    "answerIndex": 0,
+    "explanation": "11:60 - 10:30 = 1:30."
+  }
+]

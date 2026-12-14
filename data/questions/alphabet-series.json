@@ -1,0 +1,122 @@
+[
+  {
+    "id": "alphabet-series-1",
+    "question": "Complete the series: A, C, E, G, ?",
+    "options": [
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "answerIndex": 1,
+    "explanation": "Skip one letter each time (+2): G + 2 = I."
+  },
+  {
+    "id": "alphabet-series-2",
+    "question": "Complete the series: Z, X, V, T, ?",
+    "options": [
+      "S",
+      "R",
+      "Q",
+      "P"
+    ],
+    "answerIndex": 1,
+    "explanation": "Move backward by 2 letters each step: T - 2 = R."
+  },
+  {
+    "id": "alphabet-series-3",
+    "question": "Complete the series: B, E, H, K, ?",
+    "options": [
+      "M",
+      "N",
+      "O",
+      "P"
+    ],
+    "answerIndex": 1,
+    "explanation": "Each letter shifts forward by 3 positions: K + 3 = N."
+  },
+  {
+    "id": "alphabet-series-4",
+    "question": "Complete the series: A, D, I, P, ?",
+    "options": [
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "answerIndex": 2,
+    "explanation": "Positions are 1², 2², 3², 4², next is 5² = 25th letter (Y)."
+  },
+  {
+    "id": "alphabet-series-5",
+    "question": "Complete the series: AB, CD, EF, GH, ?",
+    "options": [
+      "IJ",
+      "HI",
+      "JK",
+      "KL"
+    ],
+    "answerIndex": 0,
+    "explanation": "Consecutive letter pairs: after GH comes IJ."
+  },
+  {
+    "id": "alphabet-series-6",
+    "question": "Complete the series: M, N, P, S, ?",
+    "options": [
+      "U",
+      "V",
+      "W",
+      "X"
+    ],
+    "answerIndex": 2,
+    "explanation": "Shifts are +1, +2, +3, so next is +4: S(19) + 4 = W(23)."
+  },
+  {
+    "id": "alphabet-series-7",
+    "question": "Complete the series: AZ, BY, CX, DW, ?",
+    "options": [
+      "EV",
+      "EU",
+      "FV",
+      "EW"
+    ],
+    "answerIndex": 0,
+    "explanation": "First letter moves +1 (E), second moves -1 (V)."
+  },
+  {
+    "id": "alphabet-series-8",
+    "question": "Complete the series: D, H, L, P, ?",
+    "options": [
+      "S",
+      "T",
+      "U",
+      "V"
+    ],
+    "answerIndex": 1,
+    "explanation": "Each step adds 4: P(16) + 4 = T(20)."
+  },
+  {
+    "id": "alphabet-series-9",
+    "question": "Complete the series: ACE, BDF, CEG, ?",
+    "options": [
+      "DFH",
+      "DEF",
+      "DGH",
+      "EGI"
+    ],
+    "answerIndex": 0,
+    "explanation": "Each letter shifts by +1 from the previous group: D, F, H."
+  },
+  {
+    "id": "alphabet-series-10",
+    "question": "Complete the series: Y, W, T, P, ?",
+    "options": [
+      "K",
+      "L",
+      "M",
+      "J"
+    ],
+    "answerIndex": 0,
+    "explanation": "Differences are -2, -3, -4, next -5: P(16) - 5 = K(11)."
+  }
+]

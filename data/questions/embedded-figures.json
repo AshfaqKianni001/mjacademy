@@ -1,0 +1,122 @@
+[
+  {
+    "id": "embedded-figures-1",
+    "question": "A simple 'L' shape is hidden inside which figure?",
+    "options": [
+      "A Circle",
+      "A Grid of Squares",
+      "An Oval",
+      "A Wavy Line"
+    ],
+    "answerIndex": 1,
+    "explanation": "A grid of squares contains right-angled corners forming 'L'."
+  },
+  {
+    "id": "embedded-figures-2",
+    "question": "Which shape is always embedded inside a Star of David (hexagram)?",
+    "options": [
+      "Circle",
+      "Equilateral Triangle",
+      "Pentagon",
+      "Octagon"
+    ],
+    "answerIndex": 1,
+    "explanation": "A hexagram is formed by two overlapping equilateral triangles."
+  },
+  {
+    "id": "embedded-figures-3",
+    "question": "Drawing both diagonals of a square embeds how many right-angled triangles?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answerIndex": 3,
+    "explanation": "4 small triangles + 4 half-square triangles = 8 right triangles."
+  },
+  {
+    "id": "embedded-figures-4",
+    "question": "Which letter is embedded inside the letter 'E'?",
+    "options": [
+      "C",
+      "F",
+      "O",
+      "S"
+    ],
+    "answerIndex": 1,
+    "explanation": "Removing the bottom bar of 'E' leaves 'F'."
+  },
+  {
+    "id": "embedded-figures-5",
+    "question": "A 'Z' shape is embedded inside a square with:",
+    "options": [
+      "A single diagonal from top-right to bottom-left",
+      "No diagonals",
+      "An inscribed circle",
+      "Rounded corners"
+    ],
+    "answerIndex": 0,
+    "explanation": "Top edge + diagonal + bottom edge forms 'Z'."
+  },
+  {
+    "id": "embedded-figures-6",
+    "question": "Which shape is embedded in a regular hexagon divided into 6 equal parts from its center?",
+    "options": [
+      "Square",
+      "Equilateral Triangle",
+      "Circle",
+      "Rectangle"
+    ],
+    "answerIndex": 1,
+    "explanation": "Six equilateral triangles meet at the center."
+  },
+  {
+    "id": "embedded-figures-7",
+    "question": "If you draw a plus (+) inside a square, how many smaller squares are embedded?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 2,
+    "explanation": "4 small quadrant squares + 1 outer square = 5 squares."
+  },
+  {
+    "id": "embedded-figures-8",
+    "question": "Which letter is embedded inside 'B'?",
+    "options": [
+      "P",
+      "X",
+      "V",
+      "Z"
+    ],
+    "answerIndex": 0,
+    "explanation": "The upper loop and stem of 'B' form 'P'."
+  },
+  {
+    "id": "embedded-figures-9",
+    "question": "A diamond (rhombus) is embedded inside a rectangle when you connect:",
+    "options": [
+      "Opposite corners",
+      "Midpoints of all four sides",
+      "Only two corners",
+      "Center to one corner"
+    ],
+    "answerIndex": 1,
+    "explanation": "Connecting midpoints of a rectangle forms a rhombus."
+  },
+  {
+    "id": "embedded-figures-10",
+    "question": "Which shape is NOT embedded in a cube's wireframe projection?",
+    "options": [
+      "Square",
+      "Triangle",
+      "Circle",
+      "Line segment"
+    ],
+    "answerIndex": 2,
+    "explanation": "A cube's wireframe consists solely of straight edges."
+  }
+]

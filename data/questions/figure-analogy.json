@@ -1,0 +1,122 @@
+[
+  {
+    "id": "figure-analogy-1",
+    "question": "Circle : Sphere :: Square : ?",
+    "options": [
+      "Cube",
+      "Triangle",
+      "Cone",
+      "Cylinder"
+    ],
+    "answerIndex": 0,
+    "explanation": "2D Circle corresponds to 3D Sphere; 2D Square corresponds to 3D Cube."
+  },
+  {
+    "id": "figure-analogy-2",
+    "question": "Empty Triangle : Filled Triangle :: Empty Square : ?",
+    "options": [
+      "Empty Circle",
+      "Filled Square",
+      "Dashed Square",
+      "Triangle"
+    ],
+    "answerIndex": 1,
+    "explanation": "The transformation fills the shape."
+  },
+  {
+    "id": "figure-analogy-3",
+    "question": "Vertical Line : Horizontal Line :: Up Arrow : ?",
+    "options": [
+      "Down Arrow",
+      "Right Arrow",
+      "Circle",
+      "Double Arrow"
+    ],
+    "answerIndex": 1,
+    "explanation": "90° clockwise rotation turns Vertical to Horizontal, and Up Arrow to Right Arrow."
+  },
+  {
+    "id": "figure-analogy-4",
+    "question": "1 Circle : 2 Circles :: 1 Star : ?",
+    "options": [
+      "1 Square",
+      "2 Stars",
+      "3 Stars",
+      "0 Stars"
+    ],
+    "answerIndex": 1,
+    "explanation": "The quantity doubles from 1 to 2."
+  },
+  {
+    "id": "figure-analogy-5",
+    "question": "Large Square containing Small Circle : Large Circle containing Small Square :: Large Triangle containing Small Dot : ?",
+    "options": [
+      "Large Dot containing Small Triangle",
+      "Two Triangles",
+      "Empty Triangle",
+      "Small Circle"
+    ],
+    "answerIndex": 0,
+    "explanation": "Inner and outer shapes swap roles."
+  },
+  {
+    "id": "figure-analogy-6",
+    "question": "Triangle (3 sides) : 3 Dots :: Pentagon (5 sides) : ?",
+    "options": [
+      "3 Dots",
+      "4 Dots",
+      "5 Dots",
+      "6 Dots"
+    ],
+    "answerIndex": 2,
+    "explanation": "Number of dots equals number of sides (5)."
+  },
+  {
+    "id": "figure-analogy-7",
+    "question": "Arrow pointing Left : Arrow pointing Right :: Clockwise Arc : ?",
+    "options": [
+      "Counter-Clockwise Arc",
+      "Straight Line",
+      "Square",
+      "Dot"
+    ],
+    "answerIndex": 0,
+    "explanation": "Direction is reversed."
+  },
+  {
+    "id": "figure-analogy-8",
+    "question": "Square split into 2 halves : 2 Triangles :: Circle split into 4 quarters : ?",
+    "options": [
+      "4 Sectors",
+      "2 Semicircles",
+      "4 Squares",
+      "1 Ring"
+    ],
+    "answerIndex": 0,
+    "explanation": "Splitting a circle into 4 quarters produces 4 sectors."
+  },
+  {
+    "id": "figure-analogy-9",
+    "question": "Black Square with White Dot : White Square with Black Dot :: Black Circle with White Cross : ?",
+    "options": [
+      "White Circle with Black Cross",
+      "Black Circle",
+      "White Square",
+      "Gray Circle"
+    ],
+    "answerIndex": 0,
+    "explanation": "Colors invert between foreground and background."
+  },
+  {
+    "id": "figure-analogy-10",
+    "question": "Unshaded Hexagon : Shaded Hexagon :: Unshaded Diamond : ?",
+    "options": [
+      "Shaded Diamond",
+      "Shaded Circle",
+      "Unshaded Square",
+      "Triangle"
+    ],
+    "answerIndex": 0,
+    "explanation": "Same shape becomes shaded."
+  }
+]

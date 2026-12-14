@@ -1,0 +1,122 @@
+[
+  {
+    "id": "general-knowledge-1",
+    "question": "Which is the largest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Pacific Ocean is the largest and deepest ocean."
+  },
+  {
+    "id": "general-knowledge-2",
+    "question": "What is the currency of Japan?",
+    "options": [
+      "Won",
+      "Yuan",
+      "Yen",
+      "Ringgit"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Japanese currency is the Yen."
+  },
+  {
+    "id": "general-knowledge-3",
+    "question": "Which is the capital of Turkey?",
+    "options": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Bursa"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ankara is the capital of Turkey."
+  },
+  {
+    "id": "general-knowledge-4",
+    "question": "How many continents are there in the world?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answerIndex": 2,
+    "explanation": "Asia, Africa, North America, South America, Antarctica, Europe, Australia."
+  },
+  {
+    "id": "general-knowledge-5",
+    "question": "Which gas do plants primarily absorb for photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Hydrogen"
+    ],
+    "answerIndex": 2,
+    "explanation": "Plants absorb CO₂ for photosynthesis."
+  },
+  {
+    "id": "general-knowledge-6",
+    "question": "Where is the headquarters of the United Nations (UN)?",
+    "options": [
+      "Geneva",
+      "London",
+      "New York",
+      "Paris"
+    ],
+    "answerIndex": 2,
+    "explanation": "UN headquarters is in New York City."
+  },
+  {
+    "id": "general-knowledge-7",
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Earth",
+      "Mercury",
+      "Mars"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mercury is the innermost planet."
+  },
+  {
+    "id": "general-knowledge-8",
+    "question": "Who invented the telephone?",
+    "options": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Nikola Tesla",
+      "Isaac Newton"
+    ],
+    "answerIndex": 1,
+    "explanation": "Alexander Graham Bell patented the telephone in 1876."
+  },
+  {
+    "id": "general-knowledge-9",
+    "question": "Which is the largest desert in the world (non-polar)?",
+    "options": [
+      "Thar",
+      "Gobi",
+      "Sahara",
+      "Kalahari"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Sahara is the largest hot desert."
+  },
+  {
+    "id": "general-knowledge-10",
+    "question": "What does 'ISSB' stand for in Pakistan Armed Forces?",
+    "options": [
+      "Inter Services Selection Board",
+      "International Security Service Bureau",
+      "Internal Staff Selection Board",
+      "Inter State Service Board"
+    ],
+    "answerIndex": 0,
+    "explanation": "ISSB stands for Inter Services Selection Board."
+  }
+]

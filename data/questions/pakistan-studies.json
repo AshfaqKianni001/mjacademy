@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pakistan-studies-1",
+    "question": "When did Pakistan come into existence?",
+    "options": [
+      "14 August 1947",
+      "15 August 1947",
+      "23 March 1940",
+      "11 September 1948"
+    ],
+    "answerIndex": 0,
+    "explanation": "Pakistan gained independence on 14 August 1947."
+  },
+  {
+    "id": "pakistan-studies-2",
+    "question": "Who was the first Governor-General of Pakistan?",
+    "options": [
+      "Liaquat Ali Khan",
+      "Quaid-e-Azam Muhammad Ali Jinnah",
+      "Allama Iqbal",
+      "Khawaja Nazimuddin"
+    ],
+    "answerIndex": 1,
+    "explanation": "Quaid-e-Azam served as the first Governor-General."
+  },
+  {
+    "id": "pakistan-studies-3",
+    "question": "The Pakistan Resolution was passed on 23 March 1940 in:",
+    "options": [
+      "Karachi",
+      "Islamabad",
+      "Lahore",
+      "Peshawar"
+    ],
+    "answerIndex": 2,
+    "explanation": "Passed at Minto Park (now Iqbal Park), Lahore."
+  },
+  {
+    "id": "pakistan-studies-4",
+    "question": "Which is the highest mountain peak in Pakistan?",
+    "options": [
+      "Nanga Parbat",
+      "K2",
+      "Tirich Mir",
+      "Broad Peak"
+    ],
+    "answerIndex": 1,
+    "explanation": "K2 (8,611 m) is the highest peak in Pakistan and second highest in the world."
+  },
+  {
+    "id": "pakistan-studies-5",
+    "question": "Which river is the longest in Pakistan?",
+    "options": [
+      "Jhelum",
+      "Chenab",
+      "Indus",
+      "Ravi"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Indus River is Pakistan's longest river."
+  },
+  {
+    "id": "pakistan-studies-6",
+    "question": "Who wrote the National Anthem of Pakistan?",
+    "options": [
+      "Allama Iqbal",
+      "Hafeez Jalandhari",
+      "Faiz Ahmed Faiz",
+      "Josh Malihabadi"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hafeez Jalandhari wrote the lyrics of Qaumi Tarana."
+  },
+  {
+    "id": "pakistan-studies-7",
+    "question": "Which is the capital city of Khyber Pakhtunkhwa?",
+    "options": [
+      "Abbottabad",
+      "Peshawar",
+      "Mardan",
+      "Karak"
+    ],
+    "answerIndex": 1,
+    "explanation": "Peshawar is the provincial capital of Khyber Pakhtunkhwa."
+  },
+  {
+    "id": "pakistan-studies-8",
+    "question": "When was the 1973 Constitution of Pakistan enforced?",
+    "options": [
+      "14 August 1973",
+      "23 March 1973",
+      "10 April 1973",
+      "1 July 1973"
+    ],
+    "answerIndex": 0,
+    "explanation": "Enforced on 14 August 1973."
+  },
+  {
+    "id": "pakistan-studies-9",
+    "question": "Who was the first Prime Minister of Pakistan?",
+    "options": [
+      "Liaquat Ali Khan",
+      "Ayub Khan",
+      "Zulfikar Ali Bhutto",
+      "Iskander Mirza"
+    ],
+    "answerIndex": 0,
+    "explanation": "Nawabzada Liaquat Ali Khan was Pakistan's first Prime Minister."
+  },
+  {
+    "id": "pakistan-studies-10",
+    "question": "Pakistan's national flower is:",
+    "options": [
+      "Rose",
+      "Jasmine",
+      "Tulip",
+      "Sunflower"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jasmine (Chambeli) is the national flower of Pakistan."
+  }
+]

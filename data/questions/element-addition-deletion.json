@@ -1,0 +1,122 @@
+[
+  {
+    "id": "element-addition-deletion-1",
+    "question": "Frame 1 has 1 line, Frame 2 has 2 lines, Frame 3 has 3 lines. Frame 4 has:",
+    "options": [
+      "2 lines",
+      "3 lines",
+      "4 lines",
+      "5 lines"
+    ],
+    "answerIndex": 2,
+    "explanation": "One line is added per step."
+  },
+  {
+    "id": "element-addition-deletion-2",
+    "question": "Frame 1 has 5 dots, Frame 2 has 4 dots, Frame 3 has 3 dots. Frame 4 has:",
+    "options": [
+      "1 dot",
+      "2 dots",
+      "3 dots",
+      "4 dots"
+    ],
+    "answerIndex": 1,
+    "explanation": "One dot is deleted per step."
+  },
+  {
+    "id": "element-addition-deletion-3",
+    "question": "A square gains 1 corner dot per frame: 1, 2, 3. In Frame 4, how many corner dots?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "0"
+    ],
+    "answerIndex": 1,
+    "explanation": "All 4 corners now have dots."
+  },
+  {
+    "id": "element-addition-deletion-4",
+    "question": "Frame 1: Circle. Frame 2: Circle + Triangle. Frame 3: Circle + Triangle + Square. Frame 4 adds:",
+    "options": [
+      "A new shape (e.g., Star)",
+      "Deletes Circle",
+      "Deletes all",
+      "Repeats Frame 1"
+    ],
+    "answerIndex": 0,
+    "explanation": "Each frame adds one new geometric element."
+  },
+  {
+    "id": "element-addition-deletion-5",
+    "question": "A 6-sided hexagon loses 1 side per step: 6 sides, 5 sides, 4 sides. Next?",
+    "options": [
+      "3 sides (Triangle)",
+      "2 sides",
+      "5 sides",
+      "6 sides"
+    ],
+    "answerIndex": 0,
+    "explanation": "Deleting 1 side from 4 leaves 3 sides (Triangle)."
+  },
+  {
+    "id": "element-addition-deletion-6",
+    "question": "In Frame 1, 4 petals are shown. Each step removes 1 petal clockwise. After 2 steps, how many petals remain?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answerIndex": 1,
+    "explanation": "4 - 2 = 2 petals remain."
+  },
+  {
+    "id": "element-addition-deletion-7",
+    "question": "Each step adds 2 small stars: 2, 4, 6. Next step?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answerIndex": 1,
+    "explanation": "6 + 2 = 8 stars."
+  },
+  {
+    "id": "element-addition-deletion-8",
+    "question": "A grid starts with 9 shaded cells and unshades 3 cells each step: 9, 6, 3. Next?",
+    "options": [
+      "0 shaded cells",
+      "1 shaded cell",
+      "3 shaded cells",
+      "6 shaded cells"
+    ],
+    "answerIndex": 0,
+    "explanation": "3 - 3 = 0 shaded cells."
+  },
+  {
+    "id": "element-addition-deletion-9",
+    "question": "Frame 1: +1 dot; Frame 2: +2 dots; Frame 3: +3 dots. Starting from 1 dot (F1=2, F2=4, F3=7), F4 has:",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answerIndex": 2,
+    "explanation": "Adding +4 to 7 gives 11 dots."
+  },
+  {
+    "id": "element-addition-deletion-10",
+    "question": "Alternating rule: +2, -1, +2, -1. Starting at 3: 3, 5, 4, 6, ?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "4"
+    ],
+    "answerIndex": 0,
+    "explanation": "Next operation is -1: 6 - 1 = 5."
+  }
+]

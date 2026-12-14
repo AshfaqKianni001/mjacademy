@@ -1,0 +1,122 @@
+[
+  {
+    "id": "islamic-studies-1",
+    "question": "How many Surahs are in the Holy Quran?",
+    "options": [
+      "110",
+      "112",
+      "114",
+      "116"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Holy Quran consists of 114 Surahs."
+  },
+  {
+    "id": "islamic-studies-2",
+    "question": "Which is the first pillar of Islam?",
+    "options": [
+      "Salah",
+      "Zakat",
+      "Shahadah (Kalima Tayyibah)",
+      "Sawm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Declaration of faith (Shahadah) is the first pillar."
+  },
+  {
+    "id": "islamic-studies-3",
+    "question": "In which month was the Holy Quran revealed?",
+    "options": [
+      "Muharram",
+      "Rajab",
+      "Ramadan",
+      "Shawwal"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Quran began to be revealed in Ramadan."
+  },
+  {
+    "id": "islamic-studies-4",
+    "question": "How many daily obligatory prayers (Salah) are there?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answerIndex": 2,
+    "explanation": "Fajr, Zuhr, Asr, Maghrib, and Isha — 5 daily prayers."
+  },
+  {
+    "id": "islamic-studies-5",
+    "question": "Which angel brought revelations to Prophet Muhammad (PBUH)?",
+    "options": [
+      "Hazrat Mikael (AS)",
+      "Hazrat Jibrail (AS)",
+      "Hazrat Israfil (AS)",
+      "Hazrat Izrail (AS)"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hazrat Jibrail (AS) delivered Wahi."
+  },
+  {
+    "id": "islamic-studies-6",
+    "question": "What is the shortest Surah in the Holy Quran?",
+    "options": [
+      "Surah Al-Ikhlas",
+      "Surah Al-Kawthar",
+      "Surah Al-Asr",
+      "Surah Al-Fatiha"
+    ],
+    "answerIndex": 1,
+    "explanation": "Surah Al-Kawthar has 3 short verses."
+  },
+  {
+    "id": "islamic-studies-7",
+    "question": "The Battle of Badr took place in which Hijri year?",
+    "options": [
+      "1 AH",
+      "2 AH",
+      "3 AH",
+      "5 AH"
+    ],
+    "answerIndex": 1,
+    "explanation": "The Battle of Badr occurred in 2 AH (624 CE)."
+  },
+  {
+    "id": "islamic-studies-8",
+    "question": "Who was the first Caliph of Islam?",
+    "options": [
+      "Hazrat Umar (RA)",
+      "Hazrat Abu Bakr Siddiq (RA)",
+      "Hazrat Usman (RA)",
+      "Hazrat Ali (RA)"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hazrat Abu Bakr Siddiq (RA) was the first Caliph."
+  },
+  {
+    "id": "islamic-studies-9",
+    "question": "What is the nisab rate of Zakat on savings/gold?",
+    "options": [
+      "1.5%",
+      "2.5%",
+      "5%",
+      "10%"
+    ],
+    "answerIndex": 1,
+    "explanation": "Zakat on wealth/savings held for a year is 2.5%."
+  },
+  {
+    "id": "islamic-studies-10",
+    "question": "In which city is Masjid-e-Nabawi located?",
+    "options": [
+      "Makkah",
+      "Madinah",
+      "Jerusalem",
+      "Taif"
+    ],
+    "answerIndex": 1,
+    "explanation": "Masjid-e-Nabawi is in Madinah Munawwarah."
+  }
+]

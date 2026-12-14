@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ranking-age-ordering-1",
+    "question": "Ali is 7th from the left and 9th from the right in a line. How many students are in the line?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "answerIndex": 1,
+    "explanation": "Total = 7 + 9 - 1 = 15."
+  },
+  {
+    "id": "ranking-age-ordering-2",
+    "question": "Sara is taller than Hina, and Hina is taller than Zainab. Who is the shortest?",
+    "options": [
+      "Sara",
+      "Hina",
+      "Zainab",
+      "Cannot tell"
+    ],
+    "answerIndex": 2,
+    "explanation": "Order: Sara > Hina > Zainab, so Zainab is shortest."
+  },
+  {
+    "id": "ranking-age-ordering-3",
+    "question": "A father is 36 years old and his son is 12. In how many years will the father be twice as old as the son?",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answerIndex": 1,
+    "explanation": "In 12 years, father = 48 and son = 24 (48 = 2 × 24)."
+  },
+  {
+    "id": "ranking-age-ordering-4",
+    "question": "In a class of 30 students, Hamza ranks 10th from the top. What is his rank from the bottom?",
+    "options": [
+      "20th",
+      "21st",
+      "22nd",
+      "19th"
+    ],
+    "answerIndex": 1,
+    "explanation": "Rank from bottom = 30 - 10 + 1 = 21st."
+  },
+  {
+    "id": "ranking-age-ordering-5",
+    "question": "If A is older than B, C is older than A, and D is older than C, who is the youngest?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answerIndex": 1,
+    "explanation": "Order: D > C > A > B, so B is the youngest."
+  },
+  {
+    "id": "ranking-age-ordering-6",
+    "question": "The sum of ages of two brothers is 26. One is 4 years older than the other. How old is the younger brother?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answerIndex": 2,
+    "explanation": "x + (x + 4) = 26 => 2x = 22 => x = 11."
+  },
+  {
+    "id": "ranking-age-ordering-7",
+    "question": "Bilal finished ahead of Tariq, and Usman finished behind Tariq. Who finished first?",
+    "options": [
+      "Bilal",
+      "Tariq",
+      "Usman",
+      "Tie"
+    ],
+    "answerIndex": 0,
+    "explanation": "Order: Bilal, Tariq, Usman."
+  },
+  {
+    "id": "ranking-age-ordering-8",
+    "question": "If there are 20 cadets in a row and Kashif is 5th from the front, how many cadets are behind him?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "answerIndex": 1,
+    "explanation": "20 - 5 = 15 cadets behind him."
+  },
+  {
+    "id": "ranking-age-ordering-9",
+    "question": "A mother is 3 times as old as her daughter. If the daughter is 10, what is the mother's age?",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "40"
+    ],
+    "answerIndex": 1,
+    "explanation": "3 × 10 = 30 years."
+  },
+  {
+    "id": "ranking-age-ordering-10",
+    "question": "Arrange from smallest to largest: 0.5, 0.25, 0.75, 0.1. Which is second?",
+    "options": [
+      "0.1",
+      "0.25",
+      "0.5",
+      "0.75"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ascending order: 0.1, 0.25, 0.5, 0.75."
+  }
+]
