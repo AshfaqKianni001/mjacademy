@@ -14,6 +14,7 @@ import {
   Users,
   Calendar,
 } from "lucide-react";
+import { withBasePath } from "@/lib/assetPath";
 import { COURSES, FORCES, getCourse } from "@/data/courses";
 import { Section } from "@/components/ui/Section";
 import { Card } from "@/components/ui/Card";
@@ -96,7 +97,7 @@ export default async function CourseHubPage({ params }: PageProps) {
             <div className="lg:col-span-5">
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-gold/40 shadow-xl">
                 <Image
-                  src={course.image}
+                  src={withBasePath(course.image)}
                   alt={course.name}
                   fill
                   className="object-cover"

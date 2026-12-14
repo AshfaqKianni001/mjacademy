@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Send, CheckCircle2, AlertCircle } from "lucide-react";
+import { siteConfig } from "@/data/site";
 import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 
@@ -19,28 +20,45 @@ export function ContactForm() {
     setStatus("submitting");
     setFeedback("");
 
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, phone, email, course, message }),
-      });
-      const data = await res.json();
-      if (!res.ok) {
+    const webhookUrl = process.env.NEXT_PUBLIC_CONTACT_WEBHOOK_URL;
+    if (webhookUrl) {
+      try {
+        const res = await fetch(webhookUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name, phone, email, course, message }),
+        });
+        if (!res.ok) throw new Error("Submission failed");
+        setStatus("success");
+        setFeedback("Thank you! Your inquiry has been sent.");
+        setName("");
+        setPhone("");
+        setEmail("");
+        setMessage("");
+        return;
+      } catch {
         setStatus("error");
-        setFeedback(data.error || "Something went wrong.");
+        setFeedback("Could not send via form endpoint. Please message us on WhatsApp.");
         return;
       }
-      setStatus("success");
-      setFeedback(data.message);
-      setName("");
-      setPhone("");
-      setEmail("");
-      setMessage("");
-    } catch {
-      setStatus("error");
-      setFeedback("Network error. Please contact us directly on WhatsApp.");
     }
+
+    // Static GitHub Pages fallback: open pre-filled WhatsApp message
+    const text = [
+      `Assalam-o-Alaikum MJ Forces Academy,`,
+      `Name: ${name}`,
+      `Phone: ${phone}`,
+      email ? `Email: ${email}` : null,
+      `Course: ${course}`,
+      `Message: ${message}`,
+    ]
+      .filter(Boolean)
+      .join("\n");
+
+    const waUrl = `${siteConfig.whatsapp}?text=${encodeURIComponent(text)}`;
+    window.open(waUrl, "_blank", "noopener,noreferrer");
+    setStatus("success");
+    setFeedback("Opening WhatsApp with your message so our team in Karak can reply directly.");
   };
 
   return (
@@ -171,10 +189,9 @@ export function ContactForm() {
           disabled={status === "submitting"}
         >
           <Send className="h-4 w-4" aria-hidden="true" />
-          <span>{status === "submitting" ? "Sending..." : "Send Message"}</span>
+          <span>{status === "submitting" ? "Sending..." : "Send via WhatsApp"}</span>
         </Button>
       </form>
     </Card>
   );
 }
-

@@ -12,8 +12,8 @@ export const siteConfig = {
   whatsappChannel: "https://wa.me/923336332017", // TODO: replace with official WhatsApp Channel invite link if separate
   email: "Muhammadjehanzeb432@gmail.com",
   youtube: "https://www.youtube.com/@MuhammadJehanzeb-ng9zf",
-  url: "https://mjforcesacademy.vercel.app", // TODO: update to final custom domain when deployed
-  logo: "/brand/logo.svg",
+  url: "https://ashfaqkianni001.github.io/mjacademy",
+  logo: "/mjacademy/brand/logo.svg",
   disclaimer:
     "Independent educational and test-preparation platform. Not affiliated with the Pakistan Armed Forces or ISSB.",
   stats: [

@@ -3,6 +3,8 @@ import { siteConfig } from "@/data/site";
 import { COURSES } from "@/data/courses";
 import { TEST_TOPICS } from "@/data/testSeries";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url;
   const now = new Date();

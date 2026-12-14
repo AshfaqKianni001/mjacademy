@@ -15,6 +15,7 @@ import {
   Target,
   Youtube,
 } from "lucide-react";
+import { withBasePath } from "@/lib/assetPath";
 import { siteConfig } from "@/data/site";
 import { FORCES, getPopularCourses, type ForceSlug } from "@/data/courses";
 import { HOME_FAQS, HOME_TESTIMONIALS } from "@/data/home";
@@ -122,7 +123,7 @@ export default function HomePage() {
             <FadeInUp delay={0.1} className="lg:col-span-5">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border-2 border-gold/40 shadow-2xl">
                 <Image
-                  src="/images/army/hero-cadetsReal.jpg"
+                  src={withBasePath("/images/army/hero-cadetsReal.jpg")}
                   alt="Pakistan Armed Forces cadets in parade formation"
                   fill
                   className="object-cover"
@@ -175,7 +176,7 @@ export default function HomePage() {
               <Card key={force} hover className="overflow-hidden flex flex-col">
                 <div className="relative h-52 w-full">
                   <Image
-                    src={image}
+                    src={withBasePath(image)}
                     alt={info.name}
                     fill
                     className="object-cover"

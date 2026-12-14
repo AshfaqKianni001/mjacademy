@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Award, MapPin, ShieldCheck, Users } from "lucide-react";
+import { withBasePath } from "@/lib/assetPath";
 import { siteConfig } from "@/data/site";
 import { Section } from "@/components/ui/Section";
 import { Card } from "@/components/ui/Card";
@@ -66,7 +67,7 @@ export default function AboutPage() {
           <div className="lg:col-span-5">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-gold/40 shadow-card">
               <Image
-                src="/images/army/ParadeSquad.jpg"
+                src={withBasePath("/images/army/ParadeSquad.jpg")}
                 alt="MJ Forces Academy preparation spirit"
                 fill
                 className="object-cover"

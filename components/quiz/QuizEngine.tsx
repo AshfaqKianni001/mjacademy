@@ -13,6 +13,7 @@ import {
   Award,
   AlertCircle,
 } from "lucide-react";
+import { withBasePath } from "@/lib/assetPath";
 import type { QuestionItem } from "@/data/testSeries";
 import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
@@ -324,7 +325,7 @@ export function QuizEngine({
           {currentQuestion.image && (
             <div className="relative h-48 w-full mb-5 rounded-xl overflow-hidden border border-gray-200 bg-white">
               <Image
-                src={currentQuestion.image}
+                src={withBasePath(currentQuestion.image)}
                 alt={`Diagram for question ${currentIndex + 1}`}
                 fill
                 className="object-contain p-2"

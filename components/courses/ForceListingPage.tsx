@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BookOpen, FileText, CheckCircle2 } from "lucide-react";
+import { withBasePath } from "@/lib/assetPath";
 import { FORCES, getCoursesByForce, type ForceSlug } from "@/data/courses";
 import { Section } from "@/components/ui/Section";
 import { Card } from "@/components/ui/Card";
@@ -41,7 +42,7 @@ export function ForceListingPage({ force }: { force: ForceSlug }) {
             <div className="lg:col-span-5">
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-gold/40 shadow-xl">
                 <Image
-                  src={info.heroImage}
+                  src={withBasePath(info.heroImage)}
                   alt={info.name}
                   fill
                   className="object-cover"
@@ -71,7 +72,7 @@ export function ForceListingPage({ force }: { force: ForceSlug }) {
             <Card key={course.slug} hover className="flex flex-col overflow-hidden">
               <div className="relative h-44 w-full bg-green-900/10">
                 <Image
-                  src={course.image}
+                  src={withBasePath(course.image)}
                   alt={course.name}
                   fill
                   className="object-cover"
